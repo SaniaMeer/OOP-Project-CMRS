@@ -143,8 +143,6 @@ Program ends
 
 ---
 
-<<<<<<< HEAD
+
 *Campus Management & Record System — C++ OOP Project*
-=======
-*Campus Management & Record System — C++ OOP Project*
->>>>>>> 5964465b86d37d7e738cffa0b4366f9d2d95e89d
+
